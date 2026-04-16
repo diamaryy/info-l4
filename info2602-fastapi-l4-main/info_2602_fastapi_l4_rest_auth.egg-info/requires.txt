@@ -1,0 +1,13 @@
+fastapi[standard]
+httpx
+pwdlib[argon2]
+pyjwt
+pytest-asyncio
+pytest
+ruff
+sqlmodel
+tabulate
+typer
+uvicorn[standard]
+
+[dev]

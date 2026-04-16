@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: info-2602-fastapi-l4-rest-auth
+Version: 0.0.1
+Summary: Week 4 Lab on REST and auth
+Author-email: Kwasi Edwards <kwasiedwards@gmail.com>
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi[standard]
+Requires-Dist: httpx
+Requires-Dist: pwdlib[argon2]
+Requires-Dist: pyjwt
+Requires-Dist: pytest-asyncio
+Requires-Dist: pytest
+Requires-Dist: ruff
+Requires-Dist: sqlmodel
+Requires-Dist: tabulate
+Requires-Dist: typer
+Requires-Dist: uvicorn[standard]
+Provides-Extra: dev
+
+# info2602-fastapi-l4
